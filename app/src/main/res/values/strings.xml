@@ -3,4 +3,8 @@
     <string name="image_preview_empty">暂无图片</string>
     <string name="image_preview_description">已选图片</string>
     <string name="pick_image">选择图片</string>
+    <string name="pick_image_again">重新选择</string>
+    <string name="image_preview_loading">正在加载…</string>
+    <string name="image_preview_error">无法预览这张图片</string>
+    <string name="photo_picker_unavailable">无法打开系统照片选择器</string>
 </resources>
