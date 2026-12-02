@@ -1,3 +1,6 @@
 <resources>
-    <string name="app_name">exp_04</string>
+    <string name="app_name">图片选择</string>
+    <string name="image_preview_empty">暂无图片</string>
+    <string name="image_preview_description">已选图片</string>
+    <string name="pick_image">选择图片</string>
 </resources>
