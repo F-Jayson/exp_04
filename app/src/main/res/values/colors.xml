@@ -2,4 +2,9 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="picker_primary">#006C72</color>
+    <color name="picker_on_primary">#FFFFFF</color>
+    <color name="picker_preview_background">#EAF3F4</color>
+    <color name="picker_preview_outline">#CEDFE1</color>
+    <color name="picker_preview_text">#395B5F</color>
 </resources>
