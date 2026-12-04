@@ -48,6 +48,21 @@
                 style="@style/Widget.Exp_04.ToolboxButton"
                 android:text="@string/toolbox_open_dialer" />
 
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/toolbox_compose_sms"
+                style="@style/Widget.Exp_04.ToolboxButton"
+                android:text="@string/toolbox_compose_sms" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/toolbox_open_map"
+                style="@style/Widget.Exp_04.ToolboxButton"
+                android:text="@string/toolbox_open_map" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/toolbox_compose_email"
+                style="@style/Widget.Exp_04.ToolboxButton"
+                android:text="@string/toolbox_compose_email" />
+
         </LinearLayout>
 
     </androidx.core.widget.NestedScrollView>
