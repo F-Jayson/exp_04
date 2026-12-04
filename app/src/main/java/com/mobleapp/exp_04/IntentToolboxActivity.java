@@ -4,6 +4,7 @@ import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.net.Uri;
 import android.os.Bundle;
+import android.provider.Settings;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -28,6 +29,8 @@ public class IntentToolboxActivity extends AppCompatActivity {
         findViewById(R.id.toolbox_compose_sms).setOnClickListener(view -> composeSms());
         findViewById(R.id.toolbox_open_map).setOnClickListener(view -> openMap());
         findViewById(R.id.toolbox_compose_email).setOnClickListener(view -> composeEmail());
+        findViewById(R.id.toolbox_share_text).setOnClickListener(view -> shareText());
+        findViewById(R.id.toolbox_open_settings).setOnClickListener(view -> openSettings());
     }
 
     private void openWebPage() {
@@ -56,6 +59,17 @@ public class IntentToolboxActivity extends AppCompatActivity {
         String body = Uri.encode(getString(R.string.toolbox_demo_email_body));
         Uri mail = Uri.parse("mailto:" + EMAIL_ADDRESS + "?subject=" + subject + "&body=" + body);
         launch(new Intent(Intent.ACTION_SENDTO, mail));
+    }
+
+    private void shareText() {
+        Intent intent = new Intent(Intent.ACTION_SEND)
+                .setType("text/plain")
+                .putExtra(Intent.EXTRA_TEXT, getString(R.string.toolbox_demo_share_text));
+        launch(Intent.createChooser(intent, null));
+    }
+
+    private void openSettings() {
+        launch(new Intent(Settings.ACTION_SETTINGS));
     }
 
     private void launch(Intent intent) {

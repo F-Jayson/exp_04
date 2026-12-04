@@ -14,9 +14,12 @@
     <string name="toolbox_compose_sms">编辑短信</string>
     <string name="toolbox_open_map">打开地图</string>
     <string name="toolbox_compose_email">编辑邮件</string>
+    <string name="toolbox_share_text">分享文本</string>
+    <string name="toolbox_open_settings">打开系统设置</string>
     <string name="toolbox_action_unavailable">设备上没有可以完成此操作的应用</string>
     <string name="toolbox_demo_sms">你好，这是 Intent 工具箱的示例短信。</string>
     <string name="toolbox_demo_map_query">杭州西湖</string>
     <string name="toolbox_demo_email_subject">Android Intent 实验</string>
     <string name="toolbox_demo_email_body">你好，这是 Intent 工具箱的示例邮件。</string>
+    <string name="toolbox_demo_share_text">这是一条来自 Android Intent 工具箱的示例消息。</string>
 </resources>

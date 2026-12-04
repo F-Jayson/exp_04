@@ -63,6 +63,16 @@
                 style="@style/Widget.Exp_04.ToolboxButton"
                 android:text="@string/toolbox_compose_email" />
 
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/toolbox_share_text"
+                style="@style/Widget.Exp_04.ToolboxButton"
+                android:text="@string/toolbox_share_text" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/toolbox_open_settings"
+                style="@style/Widget.Exp_04.ToolboxButton"
+                android:text="@string/toolbox_open_settings" />
+
         </LinearLayout>
 
     </androidx.core.widget.NestedScrollView>
