@@ -7,4 +7,9 @@
     <string name="image_preview_loading">正在加载…</string>
     <string name="image_preview_error">无法预览这张图片</string>
     <string name="photo_picker_unavailable">无法打开系统照片选择器</string>
+    <string name="intent_toolbox_title">Intent 工具箱</string>
+    <string name="toolbox_back">返回图片选择</string>
+    <string name="toolbox_open_web">打开网页</string>
+    <string name="toolbox_open_dialer">打开拨号界面</string>
+    <string name="toolbox_action_unavailable">设备上没有可以完成此操作的应用</string>
 </resources>

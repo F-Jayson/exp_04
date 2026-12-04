@@ -1,7 +1,7 @@
 package com.mobleapp.exp_04;
 
 import android.content.ActivityNotFoundException;
-import android.content.res.Configuration;
+import android.content.Intent;
 import android.graphics.Bitmap;
 import android.graphics.ImageDecoder;
 import android.net.Uri;
@@ -18,10 +18,8 @@ import androidx.activity.result.contract.ActivityResultContracts.PickVisualMedia
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowCompat;
-import androidx.core.view.WindowInsetsCompat;
+
+import com.google.android.material.appbar.MaterialToolbar;
 
 import java.io.IOException;
 import java.util.concurrent.ExecutorService;
@@ -49,15 +47,16 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        WindowCompat.enableEdgeToEdge(getWindow());
-        int nightMode = getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK;
-        WindowCompat.getInsetsController(getWindow(), getWindow().getDecorView())
-                .setAppearanceLightStatusBars(nightMode != Configuration.UI_MODE_NIGHT_YES);
         setContentView(R.layout.activity_main);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
+        SystemBarInsets.apply(getWindow(), findViewById(R.id.main));
+
+        MaterialToolbar toolbar = findViewById(R.id.title_bar);
+        toolbar.setOnMenuItemClickListener(item -> {
+            if (item.getItemId() != R.id.open_intent_toolbox) {
+                return false;
+            }
+            startActivity(new Intent(this, IntentToolboxActivity.class));
+            return true;
         });
 
         imagePreview = findViewById(R.id.image_preview);

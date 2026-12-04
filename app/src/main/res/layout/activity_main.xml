@@ -11,12 +11,14 @@
         android:id="@+id/title_bar"
         android:layout_width="0dp"
         android:layout_height="?attr/actionBarSize"
-        android:background="@color/picker_primary"
+        android:background="@color/experiment_primary"
+        android:theme="@style/ThemeOverlay.Exp_04.Toolbar"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
+        app:menu="@menu/photo_picker_actions"
         app:title="@string/app_name"
-        app:titleTextColor="@color/picker_on_primary" />
+        app:titleTextColor="@color/experiment_on_primary" />
 
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/preview_card"
@@ -72,8 +74,8 @@
         android:layout_marginBottom="24dp"
         android:minHeight="56dp"
         android:text="@string/pick_image"
-        android:textColor="@color/picker_on_primary"
-        app:backgroundTint="@color/picker_primary"
+        android:textColor="@color/experiment_on_primary"
+        app:backgroundTint="@color/experiment_primary"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="@id/preview_card"
         app:layout_constraintStart_toStartOf="@id/preview_card"
